@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>University News</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #26364a;
+    }
+
+    header {
+      padding: 3vw;
+      color: white;
+      background-color: #173b67;
+      text-align: center;
+    }
+
+    nav {
+      padding: 12px;
+      background-color: #28527a;
+      text-align: center;
+    }
+
+    nav a {
+      margin: 0 12px;
+      color: white;
+    }
+
+    main {
+      display: flex;
+      gap: 20px;
+      width: 85%;
+      margin: 25px auto;
+    }
+
+    article, aside {
+      padding: 20px;
+      background-color: #eef4fa;
+    }
+
+    article {
+      flex: 3;
+    }
+
+    aside {
+      flex: 1;
+    }
+
+    @media (max-width: 700px) {
+      main {
+        flex-direction: column;
+        width: 94%;
+      }
+
+      header {
+        font-size: 4vw;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 5px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Chitkara University News</h1>
+  </header>
+
+  <nav>
+    <a href="#news">News</a>
+    <a href="#events">Events</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <main>
+    <article id="news">
+      <h2>Admissions Open</h2>
+      <p>Applications are now open for the new academic year.</p>
+      <p>Students can visit the college office for course details.</p>
+    </article>
+
+    <aside id="events">
+      <h2>Upcoming Event</h2>
+      <p>Science exhibition: 18 August</p>
+    </aside>
+  </main>
+</body>
+</html>

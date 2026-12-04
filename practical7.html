@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student Registraion Form</title>
+    </head>
+    <body>
+        <h2>Student Registration Form</h2>
+        <form>
+            <label>Name:</label>
+            <input type="text" required minlength="3" maxlength="30">
+            <br><br>
+            <label>Email:</label>
+            <input type="email" required>
+            <br><br>
+            <label>Password:</label>
+            <input type="password" required minlength="8">
+            <br><br>
+            <label>Age:</label>
+            <input type="number" min="16" max="30" required>
+            <br><br>
+            <label>Phone:</label>
+            <input type="tel" pattern="[0-9]{10}" required>
+            <br><br>
+            <label>Roll Number:</label>
+            <input type="text" pattern="[0-9]{8}" required>
+            <br><br>
+            <label>Date of Bith:</label>
+            <input type="date" required>
+            <br><br>
+            <input type="checkbox" required>
+            I agree to the terms and conditions.
+            <br><br>
+            <input type="submit" value="Register">
+            <input type="reset" value="Reset">
+ 
+        </form>
+    </body>
+</html>

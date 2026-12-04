@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student Registration</title>
+    </head>
+    <body>
+        <h1>College Student Registration Form</h1>
+        <form>
+            <label>Full Name:</label>
+            <input type="text" name="name" required>
+            <br><br>
+            <label>Email:</label>
+            <input type="email" name="email">
+            <br><br>
+            <label>Password:</label>
+            <input type="password" name="password">
+            <br><br>
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="Male">
+            Male
+            <input type="radio" name="gender" value="Female">
+            Female
+            <input type="radio" name="gender" value="Other">
+            Other
+            <br><br>
+            <label>Course:</label>
+            <select name="course">
+                <option>B.E. CSE</option>
+                <option>B.Tech</option>
+                <option>BCA</option>
+                <option>MCA</option>
+            </select>
+            <br><br>
+            <label>Hobbies:</label>
+            <input type="checkbox" name="hobby" value="Reading">
+            Reading
+            <input type="checkbox" name="hobby" value="Sports">
+            Sports
+            <input type="checkbox" name="hobby" value="Drawing">
+            Drawing
+            <br><br>
+            <label>Address:</label>
+            <br>
+            <textarea name="address" rows="4" cols="30"></textarea>
+            <br><Br>
+                <input type="submit" value="Register">
+                <input type="reset" value="Clear">
+        </form>
+    </body>
+</html>

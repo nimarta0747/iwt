@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Course Cards</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 25px;
+      font-family: Arial, sans-serif;
+      background-color: #eef2f7;
+    }
+
+    h1 {
+      text-align: center;
+      color: #173b67;
+    }
+
+    .card-container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      width: 260px;
+      min-height: 230px;
+      margin: 10px;
+      padding: 20px;
+      border: 2px solid #28527a;
+      background-color: white;
+    }
+
+    .card h2 {
+      color: #28527a;
+    }
+
+    .card button {
+      padding: 9px 15px;
+      color: white;
+      background-color: #176b55;
+      border: 0;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Popular Courses</h1>
+
+  <div class="card-container">
+    <div class="card">
+      <h2>Web Design</h2>
+      <p>Learn HTML, CSS, and basic website design.</p>
+      <button>View Course</button>
+    </div>
+
+    <div class="card">
+      <h2>Computer Science</h2>
+      <p>Explore programming and computer systems.</p>
+      <button>View Course</button>
+    </div>
+
+    <div class="card">
+      <h2>Business Studies</h2>
+      <p>Learn the basics of business and management.</p>
+      <button>View Course</button>
+    </div>
+  </div>
+</body>
+</html>
