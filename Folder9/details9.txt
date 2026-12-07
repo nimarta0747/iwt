@@ -1,0 +1,7 @@
+Aim: To plan and create a college portal that is intuitive and easy to navigate.
+
+Background: User interface design concerns the controls and layout people interact with. User experience includes how easily people can complete tasks. Clear navigation, consistent labels, grouped information, and helpful feedback can make a portal easier to use.
+
+Procedure: Identify common student tasks, such as finding courses, checking notices, or sending feedback. Sketch a layout that groups related tasks and makes important links easy to find. Build navigation, content sections, buttons, and a form. Use consistent labels and provide a clear message after an action, such as confirming that feedback was received. Ask someone to try a few tasks and note any confusing areas.
+
+Observation and result: Record whether the tester could find the requested sections and understand the available actions. Conclude that organizing content around users’ tasks can make a portal easier to use.
