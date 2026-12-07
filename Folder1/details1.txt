@@ -1,0 +1,7 @@
+Aim: To understand how a browser and web server communicate, and to observe HTTP requests and responses using browser developer tools.
+
+Background: A browser acts as a client. When a user opens a webpage, the browser sends a request for the page and its resources. The server responds with a status code, headers, and content. A webpage may require several requests for its HTML, images, stylesheets, and other resources.
+
+Procedure: Open a webpage in a browser and open Developer Tools. Select the Network panel, reload the page, and select a request. Note its URL, method, status, request headers, response headers, and timing. Inspect a few different requests, such as the main document and an image or stylesheet. Compare their types and statuses.
+
+Observation and result: The Network panel displays the page’s requests and their responses. Record a few examples and explain what their status and content type indicate. Conclude that a browser obtains webpage resources by communicating with servers through requests and responses.
