@@ -1,0 +1,7 @@
+Aim: To use pseudo-classes for element states and pseudo-elements for generated content or decoration.
+
+Background: Pseudo-classes select elements in a particular state or position, such as when a link is hovered or focused. Pseudo-elements style a specific part of an element or add decorative generated content. Generated content should not be used as the only way to provide important information.
+
+Procedure: Create a page with links, buttons, and a list. Add visible hover styling to links and buttons. Add a distinct focus style and test it using the keyboard. Style a selected list position, such as the first item. Add a decorative symbol or marker before a label using a pseudo-element. Check that the page still makes sense without the decoration.
+
+Observation and result: The page shows different styles for relevant interaction states and positions. Conclude that
