@@ -1,0 +1,7 @@
+Aim: To test a responsive college event webpage in different browsers and screen sizes, identify compatibility issues, and optimize its resources.
+
+Background: Browsers and devices may display a page differently. Large images and unnecessary resources can slow loading. Testing at different viewport sizes can reveal layout and usability problems that are not visible on one device.
+
+Procedure: Open the webpage in the browsers available for the practical. Test it at mobile, tablet, and desktop widths. Check that navigation, forms, images, and media work. Record any differences or errors. Identify oversized images or unused resources, optimize them as appropriate, and retest the page to confirm that its appearance and behavior remain correct.
+
+Observation and result: Summarize the browsers and screen sizes tested, issues found, changes made, and any improvement observed. Conclude that testing and optimization should be followed by another round of checks.
