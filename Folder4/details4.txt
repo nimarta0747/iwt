@@ -1,0 +1,7 @@
+Aim: To present course information using ordered lists, unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Background: Lists organize groups of related items. Nested lists show relationships between a general topic and its subtopics. Tables are useful for structured information that naturally fits rows and columns, such as course names, durations, and credits. Links can help users move between sections or related pages.
+
+Procedure: Prepare a course information page with sections such as course overview, topics, schedule, and resources. Create navigation links to the page sections. Use a list for course features and a nested list for topics within a subject. Add a table with suitable column headings and course details. Include a link to a related resource. Test that each navigation and external link opens the correct destination.
+
+Observation and result: The course information is grouped into lists and a table, and the links work. Conclude that choosing the right HTML structure makes information easier to scan and compare.
