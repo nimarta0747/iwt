@@ -1,0 +1,7 @@
+Aim: To publish a tested static website on GitHub Pages.
+
+Background: A static website consists of files such as HTML, CSS, JavaScript, and images that a hosting service can make available on the web. Deployment settings and correct file paths affect whether the published site works.
+
+Procedure: Create a repository for the website and add the required files. Confirm that the main page and its supporting resources are in the expected folders. Configure GitHub Pages to publish from the correct branch and folder. After publishing, open the provided site address and test the main page, links, images, and stylesheets.
+
+Observation and result: Record the published address and whether the main page and its resources load correctly. Conclude that deployment makes the static website available online. Follow your class rules and do not publish private information.
