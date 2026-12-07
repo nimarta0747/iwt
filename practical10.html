@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chitkara University</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #f2f5f9;
+    }
+
+    header, section, footer {
+      background-color: white;
+      padding: 15px;
+      margin-bottom: 15px;
+    }
+
+    nav a {
+      margin-right: 15px;
+    }
+
+    img {
+      width: 300px;
+      max-width: 100%;
+    }
+
+    a:focus, input:focus, textarea:focus, button:focus {
+      outline: 3px solid orange;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Chitkara University</h1>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#courses">Courses</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Us</h2>
+      <img src="campus.jpg" alt="Main building at Chitkara University">
+      <p>Chitkara University helps students learn and prepare for their future.</p>
+    </section>
+
+    <section id="courses">
+      <h2>Courses</h2>
+      <ul>
+        <li>Computer Science</li>
+        <li>Business Studies</li>
+        <li>Environmental Science</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" required>
+
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+
+        <br><br>
+
+        <label for="question">Your question:</label>
+        <textarea id="question" rows="3"></textarea>
+
+        <br><br>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Chitkara University</p>
+  </footer>
+</body>
+</html>
