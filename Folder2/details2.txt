@@ -1,0 +1,7 @@
+Aim: To create a personal profile webpage and practise the basic structure of an HTML document.
+
+Background: HTML uses elements to organize webpage content. Headings identify topics, paragraphs contain text, and links connect to other pages. Text formatting elements can emphasize selected words. Comments can be included in the source without appearing on the rendered page.
+
+Procedure: Create a webpage with the standard HTML document structure. Add a suitable page title and a main heading with your profile name. Include paragraphs about yourself, your interests, and your studies. Use text emphasis where appropriate, add a comment in the source, and include a hyperlink. Open the page in a browser and check that the link works.
+
+Observation and result: The browser displays the profile content with a clear heading, readable paragraphs, and formatted text. The hyperlink opens its destination. Conclude that HTML elements provide structure and meaning to webpage content.
