@@ -1,0 +1,7 @@
+Aim: To practise element, class, ID, attribute, and combined CSS selectors and observe specificity and inheritance.
+
+Background: Selectors determine which elements receive a style. When multiple rules target the same property on the same element, the cascade and specificity help determine which rule applies. Some properties, such as font family and text color, can be inherited from a parent element.
+
+Procedure: Create a student profile page with several types of elements. Apply styles using element, class, ID, attribute, and combined selectors. Add a few rules that target the same element and property. Use browser developer tools to inspect the computed style and determine which rule took effect. Change a parent’s font or color and observe whether child elements inherit it.
+
+Observation and result: Record which selector rules apply and why one rule takes precedence over another. Conclude that understanding specificity and inheritance helps prevent unexpected styling.
