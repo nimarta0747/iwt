@@ -1,0 +1,7 @@
+Aim: To improve the student registration form with HTML5 validation rules.
+
+Background: Form validation checks whether an entry meets expected conditions. HTML provides attributes for required fields, email formats, minimum and maximum values, text lengths, and patterns. Browser validation can help users find common mistakes, although it does not replace validation by a server in a real application.
+
+Procedure: Identify which registration fields must not be left empty and mark them as required. Use an email field for email addresses. Set suitable length limits for text or password fields, and sensible minimum and maximum values for numeric fields. If a field needs a particular format, add a pattern and explain the format to the user. Test the form with empty, invalid, and valid entries.
+
+Observation and result: The browser shows a validation message when an entry does not meet a rule and allows valid entries to proceed. Record which rules you tested. Conclude that validation helps guide users toward complete and correctly formatted entries.
