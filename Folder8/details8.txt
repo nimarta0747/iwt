@@ -1,0 +1,7 @@
+Aim: To prepare an online course webpage using suitable metadata, a favicon, a page title, semantic elements, headings, and basic SEO practices.
+
+Background: Metadata provides information about a webpage to browsers and search services. A descriptive title helps identify the page in a browser tab or search result. A meta description can summarize the page. A logical heading structure and meaningful page text help users understand its content.
+
+Procedure: Choose a clear title that identifies the course and institution. Add a short page description and viewport metadata. Include a favicon if one is provided. Organize the page with semantic sections and a clear main heading followed by correctly ordered subheadings. Use descriptive link text and relevant content. Open the page and check its title, layout, and structure.
+
+Observation and result: The page has a useful title and description, a recognizable favicon, and logically organized content. Conclude that metadata and clear page structure support discoverability and usability.
