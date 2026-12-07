@@ -1,0 +1,7 @@
+Aim: To improve a webpage’s accessibility using semantic elements, meaningful labels, alternative text, keyboard navigation, and other accessibility features.
+
+Background: People use different ways to access websites, including a keyboard, screen reader, or magnified display. Semantic structure, descriptive image text, clear form labels, visible focus, and suitable contrast help make a webpage usable by more people.
+
+Procedure: Check that the page has meaningful landmarks and a logical heading order. Add descriptive alternative text to informative images; treat purely decorative images so they do not add unnecessary descriptions. Connect each form label with its control. Use the keyboard to move through links and controls, and check that the current focus is visible. Review text and background contrast and fix unclear link names.
+
+Observation and result: Record any issues found and the changes made. Conclude that accessibility should be considered throughout webpage design, not added only at the end.
