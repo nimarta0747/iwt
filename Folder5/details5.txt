@@ -1,0 +1,7 @@
+Aim: To create a college event webpage that includes images, audio, and video.
+
+Background: Images can display event posters or photographs. Alternative text describes an informative image for people who cannot see it or when it does not load. Audio and video controls let visitors play, pause, and adjust media themselves.
+
+Procedure: Add an event title, date, venue, and short description. Include an event poster with descriptive alternative text. Add an audio clip and a video related to the event, with playback controls. Check that the media file paths are correct and that the files play in the browser. Verify that the page remains understandable if media is unavailable.
+
+Observation and result: The page displays its poster and provides playable audio and video. Record which media formats and controls worked in your browser. Conclude that multimedia can make an event page more informative when it is presented with suitable descriptions and controls.
