@@ -1,0 +1,7 @@
+Aim: To create an HTML form for collecting student registration information.
+
+Background: Forms collect information through controls such as text fields, email fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons. A clear label helps users understand what each control is for. Related controls can be grouped together.
+
+Procedure: Plan which student details the form needs. Add labeled controls for details such as name, email, password, and address. Use radio buttons for a choice where only one answer is allowed, and checkboxes where multiple options may be selected. Add a dropdown for course selection and buttons for submitting or clearing the form. Group related items and check that each label is connected to its control.
+
+Observation and result: The form displays all planned controls and makes their purpose clear. Try entering sample information and check that each control can be used. Conclude that forms provide a structured way to collect user input.
