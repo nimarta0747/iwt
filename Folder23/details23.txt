@@ -1,0 +1,7 @@
+Aim: To maintain a deployed website by updating its content and checking links, HTML, CSS, accessibility, and responsive behavior.
+
+Background: A published webpage may need updates as information changes. Links can become broken, content can become outdated, and layout problems may appear on different devices. Regular checking helps keep the website useful.
+
+Procedure: Review the webpage and identify the content that needs updating. Make the changes and check internal and external links. Validate the HTML and CSS, then test the page using a keyboard. Check labels, image descriptions, heading structure, and visible focus. View the page at narrow and wide screen sizes. Publish the updated files and check the live webpage again.
+
+Observation and result: Record what changed and the checks performed. Conclude that website maintenance includes both content updates and checks of functionality, accessibility, and layout.
