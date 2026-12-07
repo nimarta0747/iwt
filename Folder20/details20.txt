@@ -1,0 +1,7 @@
+Aim: To identify and correct alignment, link, HTML, and CSS errors using browser developer tools.
+
+Background: Developer tools help inspect a webpage while it is open. The Elements panel shows the page structure and applied styles. The Console can report errors, while the Network panel can show missing resources. HTML and CSS validators can help identify syntax or structure problems.
+
+Procedure: Open the provided or created webpage and identify visible problems. Use the Elements panel to inspect misaligned content and its computed styles. Check the Console for errors and the Network panel for missing images or stylesheets. Verify that links point to the correct destinations. Correct the source files, reload the page, and repeat the checks.
+
+Observation and result: Record each problem, the tool used to find it, and the correction made. Conclude that systematic inspection helps locate and fix webpage errors.
