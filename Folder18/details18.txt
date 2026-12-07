@@ -1,0 +1,7 @@
+Aim: To build a responsive webpage layout using the Bootstrap Grid System and utility classes.
+
+Background: Bootstrap provides a grid based on containers, rows, and columns. Breakpoint-specific column classes can change the layout at different screen widths. Utility classes provide common styling, such as spacing or alignment, without requiring a separate custom rule for every small change.
+
+Procedure: Include the Bootstrap stylesheet using the method specified for your class. Place the page content inside a container and create a row. Divide the content into columns, choosing suitable sizes for narrow and wider screens. Apply a few utility classes for spacing or alignment. Resize the browser and inspect how the columns change.
+
+Observation and result: Record how the page layout behaves at different widths. Conclude that Bootstrap’s grid and utilities can help create consistent responsive layouts.
