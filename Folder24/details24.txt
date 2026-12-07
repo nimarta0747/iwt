@@ -1,0 +1,7 @@
+Aim: To develop and deploy a complete responsive website that combines HTML5, CSS3, Bootstrap, testing, optimization, and deployment.
+
+Background: A web project combines content structure, styling, responsive layout, usability, testing, and publication. Planning the pages and navigation before building can help keep the project organized. Testing should take place during development and again after deployment.
+
+Procedure: Choose a website topic and list its pages and main content. Plan the navigation and page layout. Build the content using semantic HTML and style it with CSS and Bootstrap where appropriate. Check that images have suitable descriptions and forms have clear labels. Test the site on different screen sizes and fix errors. Optimize large resources, deploy the site, and test the published version.
+
+Observation and result: Record the project pages, layout checks, issues fixed, optimization steps, and deployment result. Conclude that the project brings together the main techniques studied in the practicals.
