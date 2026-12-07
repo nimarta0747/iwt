@@ -1,0 +1,7 @@
+Aim: To build a student portal interface using a Bootstrap navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+Background: Bootstrap components provide ready-made patterns for common interface elements. A navbar helps users move between sections, cards group related information, and form components collect input. The content and controls still need clear labels and meaningful organization.
+
+Procedure: Create a portal page with a responsive navigation bar. Add a heading and arrange course or notice cards in a grid. Include a labeled form for searching courses or sending feedback. Use buttons with clear action labels. Test the page at narrow and wide screen sizes, and verify that navigation and form controls can be used with a keyboard.
+
+Observation and result: Record how the navigation and cards adapt to the screen size and whether the form is understandable. Conclude that Bootstrap components can support a consistent portal layout.
