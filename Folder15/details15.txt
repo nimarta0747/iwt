@@ -1,0 +1,7 @@
+Aim: To create a news webpage that works across mobile phones, tablets, and desktop screens.
+
+Background: Responsive design adapts a layout to the available screen size. Flexible widths and relative units can help content resize. Breakpoints and media queries allow a page to change its layout when the viewport reaches a chosen width. The viewport setting helps mobile browsers display a page at the intended scale.
+
+Procedure: Begin with a single-column layout suitable for a narrow screen. Use flexible widths and limit the maximum content width so lines do not become too long on large screens. Add breakpoints to introduce additional columns or adjust navigation at wider widths. Test the page at phone, tablet, and desktop sizes. Check text size, image scaling, navigation, and horizontal scrolling.
+
+Observation and result: Record how the layout changes at each size and note any issues corrected. Conclude that responsive design improves the reading experience on different devices.
