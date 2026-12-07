@@ -1,0 +1,7 @@
+Aim: To apply CSS transforms, transitions, and keyframe animations to webpage elements.
+
+Background: A transform can change an element’s visual position, size, or rotation. A transition makes a property change happen gradually. Keyframes define an animation with multiple stages. Motion should be restrained and should not make important content difficult to read or use.
+
+Procedure: Choose a card, image, or button for a small visual effect. Apply a simple transform during a hover or focus interaction. Add a transition so the change happens smoothly. Create a brief keyframe animation for a decorative element. Test the page with a keyboard and check whether the motion distracts from the content. Respect reduced-motion settings where possible.
+
+Observation and result: Record how each effect looks and whether it affects usability. Conclude that transforms, transitions, and animations can provide visual feedback when used carefully.
