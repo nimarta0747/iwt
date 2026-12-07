@@ -1,0 +1,7 @@
+Aim: To style a webpage using inline, internal, and external CSS, and practise selectors, colors, units, typography, and basic text styling.
+
+Background: CSS controls how HTML content looks. A CSS rule applies one or more property values to elements selected by a selector. Styles can be written directly on an element, in a page’s head, or in a separate stylesheet. The cascade determines which applicable style is used.
+
+Procedure: Create a simple webpage and apply a small style using each of the three methods. Link an external stylesheet to the page. Use selectors to change headings, paragraphs, and selected elements. Practise setting text color, background color, font family, font size, spacing, and alignment. Inspect the page in a browser and compare how the styles apply.
+
+Observation and result: The page displays the styles, and you can identify which rules affect each element. Conclude that external CSS is useful for keeping styles reusable and easier to maintain across pages.
