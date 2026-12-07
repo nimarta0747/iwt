@@ -1,0 +1,7 @@
+Aim: To create a responsive food menu or product catalogue using Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+Background: Flexbox lays out items along a main axis. It can distribute space between items and wrap them onto additional lines when the available width is limited. Flexible sizing helps cards use the space available without forcing a fixed layout.
+
+Procedure: Create a menu or catalogue with multiple item cards. Give the cards consistent content, such as an image, name, description, and price. Make their parent a flex container. Set the direction, spacing, alignment, and wrapping behavior. Adjust card sizing so several cards fit on wider screens and fewer fit on narrow screens. Test by resizing the browser.
+
+Observation and result: Record how the cards move and resize at different widths. Conclude that Flexbox can create flexible layouts for collections of related items.
