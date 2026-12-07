@@ -1,0 +1,7 @@
+Aim: To design a product or service card and practise margins, padding, borders, backgrounds, width, height, and box-sizing.
+
+Background: Each HTML element is laid out as a box. The box consists of content, padding, border, and margin. Padding creates space inside the border; margin creates space outside it. The box-sizing setting affects how a declared width or height relates to padding and border.
+
+Procedure: Plan a card containing an image, title, description, price, and action button. Set its width and background, add padding and a border, and place space around it with margins. Inspect its size in browser developer tools. Compare how the card dimensions behave with different box-sizing settings. Check that the card still fits on a narrow screen.
+
+Observation and result: The card has visible spacing and its dimensions behave as expected. Conclude that understanding the box model is important for accurate page layout.
