@@ -1,0 +1,7 @@
+Aim: To build a department webpage using semantic HTML5 elements.
+
+Background: Semantic elements describe the purpose of different parts of a webpage. A header typically contains introductory content; navigation contains links; the main region holds the central page content; sections group related topics; articles contain independent items; an aside holds related information; and a footer contains closing information.
+
+Procedure: Create a page for an academic department. Add the department name and a short introduction at the top. Include a navigation area with links to sections such as courses, faculty, and notices. Arrange the main information into clearly titled sections. Present each announcement as a separate article. Add related office or contact information in a side area, then place contact or copyright information at the bottom. Check the structure and heading order.
+
+Observation and result: The page is divided into meaningful regions, and its content follows a logical order. Conclude that semantic elements make webpage structure clearer for readers, browsers, and assistive technology.
